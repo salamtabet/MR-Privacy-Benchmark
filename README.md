@@ -1,6 +1,6 @@
 # Recognition and Reconstruction Attacks Against Privacy Obfuscation in Mixed Reality
 
-This repository accompanies the IJCV manuscript:
+This repository accompanies the manuscript:
 
 **Recognition and Reconstruction Attacks Against Privacy Obfuscation in Mixed Reality**
 
