@@ -15,8 +15,7 @@ The complete contents of the repository will be made publicly available **upon a
 The repository will include all resources required to reproduce the experimental results reported in the paper, including:
 
 ### Datasets
-- Controlled Experimental Dataset
-- Real-World Dataset
+- Raw Videos
 - Segmentation masks
 - Ground-truth annotations
 - Trial metadata
